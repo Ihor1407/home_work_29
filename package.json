@@ -1,0 +1,23 @@
+{
+  "name": "home_work_29",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Ihor1407/home_work_29#readme",
+  "bugs": {
+    "url": "https://github.com/Ihor1407/home_work_29/issues"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ihor1407/home_work_29.git"
+  },
+  "license": "ISC",
+  "author": "Ihor Pavlishyn",
+  "type": "module",
+  "main": "index.js",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
